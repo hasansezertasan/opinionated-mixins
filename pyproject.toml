@@ -47,9 +47,9 @@ source = "https://github.com/hasansezertasan/opinionated-mixins.git"
 
 [dependency-groups]
 dev = [
-  "tox==4.68.4",
-  "tox-uv==1.39.0",
-  "debugpy==1.8.22",
+  "tox==4.71.1",
+  "tox-uv==1.40.1",
+  "debugpy==1.8.23",
   { include-group = "style" },
   { include-group = "test" },
 ]
@@ -83,14 +83,14 @@ test = [
   "coverage[toml]==7.18.0",
   "pytest-mock==3.17.0",
   "pytest-rerunfailures==16.7",
-  "pytest-xdist[psutil]==3.8.0",
-  "pytest==9.1.1",
+  "pytest-xdist[psutil]==3.9.0",
+  "pytest==9.2.0",
   "pytest-sugar",
   "dirty-equals",
   "inline-snapshot",
   "pytest-deadfixtures==3.1.0",
-  "sqlalchemy==2.0.54",
-  "sqlmodel==0.0.50",
+  "sqlalchemy==2.1.10",
+  "sqlmodel==0.0.52",
   "mongoengine==0.29.3",
   "odmantic==1.1.0",
   "mongomock>=4.3.0",
@@ -105,7 +105,7 @@ docs = [
   "sphinx-copybutton==0.5.2",
   "sphinx-design==0.8.0",
   "sphinx-togglebutton==0.4.5",
-  "sphinx-paramlinks==0.6.0",
+  "sphinx-paramlinks==0.6.1",
   "auto-pytabs[sphinx]==0.5.0",
   "myst-parser==4.0.1",
   # Per-page "last updated" footer sourced from git commit dates (ADR-027);
@@ -116,8 +116,8 @@ docs = [
   # transitive dependency; pinned here for the explicit direct use.
   "packaging>=24.0",
   # The API reference imports each adapter so Sphinx must have their frameworks.
-  "sqlalchemy==2.0.54",
-  "sqlmodel==0.0.50",
+  "sqlalchemy==2.1.10",
+  "sqlmodel==0.0.52",
   "mongoengine==0.29.3",
   "odmantic==1.1.0",
 ]
